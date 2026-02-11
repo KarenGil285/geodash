@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mapa con Slider y Exportación</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h2>Visor GeoJSON</h2>
+
+  <div id="map"></div>
+
+  <div class="controls">
+    <input type="range" id="slider" min="0" max="2" step="1" value="0">
+    <div id="sliderValue">Capa 1</div>
+    <button id="downloadBtn">Descargar XLS</button>
+  </div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+
+  <script src="js/map.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/download.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
